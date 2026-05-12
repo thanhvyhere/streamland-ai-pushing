@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+torchvision
+huggingface_hub
+python-multipart
+pillow
+accelerate
+safetensors
+python-dotenv
+cachetools
+sentence-transformers
+faiss-cpu
